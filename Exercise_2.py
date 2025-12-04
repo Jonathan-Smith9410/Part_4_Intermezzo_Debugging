@@ -1,3 +1,5 @@
+# Original bugged code:
+# 
 # def encode(text, key):
 #     cipher = make_cipher(key)
 
