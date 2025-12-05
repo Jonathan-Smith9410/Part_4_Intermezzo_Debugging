@@ -1,3 +1,6 @@
+# See Exercise 2 for solution
+
+
 def encode(text, key):
     cipher = make_cipher(key)
 
